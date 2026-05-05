@@ -1,0 +1,51 @@
+body{overflow-x: hidden}
+
+.photobooth {
+position:absolute;
+left:10vw;
+top:10vh	
+}
+
+.bg{position:fixed;width:100vw;top:0;left:0; z-index:-2}
+
+
+p { font-family: "Cascadia Code", sans-serif; font-size:1em; color: #06402b; }
+
+.board {
+  width: 40%;
+  left:20vw;
+  height: 80vh;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px dashed #aaa;
+  border-radius: 12px;
+  background: #faf7f2;
+  position: relative;
+  overflow: hidden;
+
+  background-image: url("bg.jpeg");
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat;
+}
+
+.board img {
+  width: 120px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transform: rotate(calc(var(--r) * 1deg));
+  transition: transform 0.2s ease;
+}
+
+.board img:hover {
+  transform: scale(1.05) rotate(0deg);
+}
+
+.floatingHint {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  font-size: 12px;
+  opacity: 0.6;
+}
